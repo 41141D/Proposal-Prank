@@ -7,9 +7,9 @@ class Ui_MainWindow(QMainWindow):
     def __init__(self):
         super().__init__()
         self.timer = QTimer(self)
-        self.setWindowTitle("Marry Me Bitch")
+        self.setWindowTitle("Marry Me ")
         self.button = QPushButton("YESssssssSSSSssssSSss",self)
-        self.button2 = QPushButton("No Fuck YOU",self)
+        self.button2 = QPushButton("No", self)
         self.button.setObjectName("button")
         self.button2.setObjectName("button2")
         self.label = QLabel("Will You Marry Me?",self)
